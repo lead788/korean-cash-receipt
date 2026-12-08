@@ -1,6 +1,6 @@
 {
   "name": "korean-cash-receipt",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "현금영수증 발급내역, 소득공제 내역, 정정·취소 내역을 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean cash receipt issuance, deduction, amendment and cancellation records.",
   "keywords": [
     "korean",
