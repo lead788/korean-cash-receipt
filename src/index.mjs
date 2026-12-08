@@ -1,0 +1,20 @@
+import lib from './index.cjs';
+
+export const requestCashReceiptDeduction = lib.requestCashReceiptDeduction;
+export const getCashReceiptDeduction = lib.getCashReceiptDeduction;
+export const requestCashReceiptIssue = lib.requestCashReceiptIssue;
+export const getCashReceiptIssue = lib.getCashReceiptIssue;
+export const requestCashReceiptList = lib.requestCashReceiptList;
+export const getCashReceiptList = lib.getCashReceiptList;
+export const requestCashReceiptAmend = lib.requestCashReceiptAmend;
+export const getCashReceiptAmend = lib.getCashReceiptAmend;
+export const requestCashReceiptCancel = lib.requestCashReceiptCancel;
+export const getCashReceiptCancel = lib.getCashReceiptCancel;
+export const waitForCashReceiptDeduction = lib.waitForCashReceiptDeduction;
+export const waitForCashReceiptIssue = lib.waitForCashReceiptIssue;
+export const waitForCashReceiptList = lib.waitForCashReceiptList;
+export const waitForCashReceiptAmend = lib.waitForCashReceiptAmend;
+export const waitForCashReceiptCancel = lib.waitForCashReceiptCancel;
+export const createClient = lib.createClient;
+export const ApickError = lib.ApickError;
+export default lib.default;

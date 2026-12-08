@@ -1,0 +1,53 @@
+{
+  "name": "korean-cash-receipt",
+  "version": "1.0.0",
+  "description": "현금영수증 발급내역, 소득공제 내역, 정정·취소 내역을 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean cash receipt issuance, deduction, amendment and cancellation records.",
+  "keywords": [
+    "korean",
+    "korea",
+    "cash-receipt",
+    "receipt-deduction",
+    "expense-records",
+    "현금영수증",
+    "현금영수증조회",
+    "소득공제내역",
+    "현금영수증발급내역",
+    "현금영수증취소",
+    "지출증빙",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_cash_receipt_deduction?utm_source=npm&utm_medium=lib&utm_campaign=korean-cash-receipt",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-cash-receipt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-cash-receipt/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
