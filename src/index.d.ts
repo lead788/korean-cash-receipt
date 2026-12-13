@@ -30,7 +30,7 @@ export interface RequestCashReceiptDeductionInput {
 	authProvider: string;
 	/** 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) */
 	telco?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 현금영수증 소득공제 내역 조회 요청 */
@@ -70,7 +70,7 @@ export interface RequestCashReceiptIssueInput {
 	memo?: string;
 	/** 가맹점 사업자등록번호. 없으면 로그인 세션 값 */
 	tin?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 현금영수증 조회 요청 */
@@ -108,7 +108,7 @@ export interface RequestCashReceiptListInput {
 	transaction_type?: string;
 	/** 가맹점 사업자등록번호. 없으면 로그인 세션 값 */
 	tin?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 현금영수증 발급내역 조회 요청 */
@@ -144,7 +144,7 @@ export interface RequestCashReceiptAmendInput {
 	transaction_type?: string;
 	/** 가맹점 사업자등록번호. 없으면 로그인 세션 값 */
 	tin?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 현금영수증 정정 조회 요청 */
@@ -186,7 +186,7 @@ export interface RequestCashReceiptCancelInput {
 	lookup_to?: string;
 	/** 가맹점 사업자등록번호. 없으면 로그인 세션 값 */
 	tin?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 현금영수증 취소 조회 요청 */
