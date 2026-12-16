@@ -156,7 +156,7 @@ console.log(result);
 | `phone` | string | 필수 / Required | 본인 명의 휴대폰 번호(숫자만) | Mobile phone number in the user's own name (digits only) |
 | `authProvider` | string | 필수 / Required | 간편인증 방식 | Simple authentication method |
 | `telco` | string | 조건부 / Conditional | 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) | Carrier (required when authProvider is pass: S, K, L, SA, KA, LA) |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 
 **응답 샘플 / Sample response** — 값은 개발가이드의 가상 예시이며 개인정보·인증키 모양은 가렸습니다. 실제 값은 조회 대상과 계정에 따라 다릅니다. / Values are fictional examples from the developer guide; personal data and keys are masked. Real values depend on the target and your account.
 
@@ -334,7 +334,7 @@ console.log(result);
 | `transaction_date` | string | 선택 / Optional | 거래일자 8자리. 없으면 오늘 | Transaction date, 8 digits. Today if omitted |
 | `memo` | string | 선택 / Optional | 거래 메모 | Transaction memo |
 | `tin` | string | 선택 / Optional | 가맹점 사업자등록번호. 없으면 로그인 세션 값 | Merchant business registration number. Uses the login session value if omitted |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 
 **응답 샘플 / Sample response** — 값은 개발가이드의 가상 예시이며 개인정보·인증키 모양은 가렸습니다. 실제 값은 조회 대상과 계정에 따라 다릅니다. / Values are fictional examples from the developer guide; personal data and keys are masked. Real values depend on the target and your account.
 
@@ -485,7 +485,7 @@ console.log(result);
 | `transaction_class` | string | 선택 / Optional | 거래구분 0 승인 · 1 취소 | Transaction division: 0 approval, 1 cancellation |
 | `transaction_type` | string | 선택 / Optional | 거래유형 01 과세 · 02 면세 · 03 간이 | Transaction type: 01 taxable, 02 tax-exempt, 03 simplified |
 | `tin` | string | 선택 / Optional | 가맹점 사업자등록번호. 없으면 로그인 세션 값 | Merchant business registration number. Uses the login session value if omitted |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 
 **응답 샘플 / Sample response** — 값은 개발가이드의 가상 예시이며 개인정보·인증키 모양은 가렸습니다. 실제 값은 조회 대상과 계정에 따라 다릅니다. / Values are fictional examples from the developer guide; personal data and keys are masked. Real values depend on the target and your account.
 
@@ -651,7 +651,7 @@ console.log(result);
 | `purpose` | string | 선택 / Optional | 용도구분 0 소득공제 · 1 지출증빙. 기본 0 | Purpose type: 0 income deduction, 1 expense proof. Default 0 |
 | `transaction_type` | string | 선택 / Optional | 거래유형 01 과세 · 02 면세 · 03 간이. 기본 01 | Transaction type: 01 taxable, 02 tax-exempt, 03 simplified. Default 01 |
 | `tin` | string | 선택 / Optional | 가맹점 사업자등록번호. 없으면 로그인 세션 값 | Merchant business registration number. Uses the login session value if omitted |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 
 **응답 샘플 / Sample response** — 값은 개발가이드의 가상 예시이며 개인정보·인증키 모양은 가렸습니다. 실제 값은 조회 대상과 계정에 따라 다릅니다. / Values are fictional examples from the developer guide; personal data and keys are masked. Real values depend on the target and your account.
 
@@ -801,7 +801,7 @@ console.log(result);
 | `lookup_from` | string | 선택 / Optional | 당초 거래를 찾을 조회 시작일 8자리. 없으면 최근 31일을 최신부터 찾는다 | Query start date, 8 digits, for locating the original transaction. If omitted, the last 31 days are searched from the latest |
 | `lookup_to` | string | 선택 / Optional | 당초 거래를 찾을 조회 종료일 8자리. 없으면 조회 시작일까지 | Query end date, 8 digits, for locating the original transaction. If omitted, same as the start date |
 | `tin` | string | 선택 / Optional | 가맹점 사업자등록번호. 없으면 로그인 세션 값 | Merchant business registration number. Uses the login session value if omitted |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 
 **응답 샘플 / Sample response** — 값은 개발가이드의 가상 예시이며 개인정보·인증키 모양은 가렸습니다. 실제 값은 조회 대상과 계정에 따라 다릅니다. / Values are fictional examples from the developer guide; personal data and keys are masked. Real values depend on the target and your account.
 
